@@ -415,10 +415,10 @@ pointing it at a bake is one link:
 index.html?content=/path/to/splat_4d.sogst
 ```
 
-To run it locally (Node 18+):
+To run it locally (Node 20+):
 
 ```bash
-git clone https://github.com/solipsist-studios/supersplat-viewer.git
+git clone --recurse-submodules --branch v1.44.0-cumuli.1 https://github.com/solipsist-studios/supersplat-viewer.git
 cd supersplat-viewer && npm install && npm run develop
 # then open http://localhost:3000?content=<url of your .sogst>
 ```
